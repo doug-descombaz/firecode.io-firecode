@@ -7,6 +7,7 @@
 | [Max Consecutive Ones](https://firecode.io/problems/java/max-consecutive-ones?ref=gh) | Array | Easy | Java | [max-consecutive-ones.java](array/max-consecutive-ones/max-consecutive-ones.java) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [Reverse Integer](https://firecode.io/firelogs/problems/24-reverse-an-integer?ref=gh) | Math | Easy | Java | [reverse-integer.java](math/reverse-integer/reverse-integer.java) |
+| [Decimal to Binary](https://firecode.io/firelogs/problems/22-decimal-to-binary?ref=gh) | Recursion | Easy | Java | [decimal-to-binary.java](recursion/decimal-to-binary/decimal-to-binary.java) |
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
 | [Recursive Power](https://firecode.io/firelogs/problems/29-simple-recursive-raise-to-power?ref=gh) | Recursion | Easy | Java | [recursive-power.java](recursion/recursive-power/recursive-power.java) |
 | [Contains Duplicate](https://firecode.io/problems/java/contains-duplicate?ref=gh) | Sorting | Easy | Java | [contains-duplicate.java](sorting/contains-duplicate/contains-duplicate.java) |
