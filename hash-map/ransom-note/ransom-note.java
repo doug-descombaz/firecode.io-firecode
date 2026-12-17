@@ -12,8 +12,9 @@ public class Solution {
       magChars.merge(c, 1, Integer::sum);
     }
 
-    // Exhaust magazine by taking characters from ransome note. Deduct
-    // the count from the note if available. If not available, return
+    // Loop the ransomeNote, and exhaust the available characters from 
+    // the magazine. Deduct the count from the note if available. If 
+    // not available, return
     // false. 
     for(char c : ransomNote.toCharArray()){
       if(magChars.merge(c, -1, Integer::sum) < 0){
