@@ -7,18 +7,13 @@ import java.util.Set;
 public class Solution {
 
   public boolean containsDuplicate(int[] nums) {
-    int size = 0;
-
     Set<Integer> ints = new HashSet<>();
 
     for(int num : nums){
-      ints.add(num);
-      if(ints.size() == size){
+      if(!ints.add(num)){
         return true;
       }
-      size = ints.size();
     }
-
     return false;
   }
 }
