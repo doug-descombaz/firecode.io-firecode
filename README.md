@@ -4,6 +4,7 @@
 
 | Problem | Pattern | Difficulty | Language | Solution |
 |---|---|---|---|---|
+| [Max Consecutive Ones](https://firecode.io/problems/java/max-consecutive-ones?ref=gh) | Array | Easy | Java | [max-consecutive-ones.java](array/max-consecutive-ones/max-consecutive-ones.java) |
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
 | [Recursive Power](https://firecode.io/firelogs/problems/29-simple-recursive-raise-to-power?ref=gh) | Recursion | Easy | Java | [recursive-power.java](recursion/recursive-power/recursive-power.java) |
