@@ -18,7 +18,7 @@ public class Solution {
     }
 
     for(int num2 : nums2){
-      if(!set1.add(num2)){
+      if(set1.contains(num2)){
         returnSet.add(num2);
       }
     }
