@@ -6,6 +6,7 @@
 |---|---|---|---|---|
 | [Two Sum](https://firecode.io/solutions/two-sum?ref=gh) | Array | Easy | Java | [two-sum.java](array/two-sum/two-sum.java) |
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
+| [Recursive Power](https://firecode.io/firelogs/problems/29-simple-recursive-raise-to-power?ref=gh) | Recursion | Easy | Java | [recursive-power.java](recursion/recursive-power/recursive-power.java) |
 | [Contains Duplicate](https://firecode.io/problems/java/contains-duplicate?ref=gh) | Sorting | Easy | Java | [contains-duplicate.java](sorting/contains-duplicate/contains-duplicate.java) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
 | [Palindrome String](https://firecode.io/firelogs/problems/2-palindrome-tester?ref=gh) | Two pointers | Easy | Java | [palindrome-string.java](two-pointers/palindrome-string/palindrome-string.java) |
