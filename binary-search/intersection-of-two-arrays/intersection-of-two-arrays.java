@@ -7,7 +7,7 @@ import java.util.Set;
 public class Solution {
 
   public int[] intersection(int[] nums1, int[] nums2) {
-    // 1) Loop nums1 with abandon and add to set.
+    // 1) Loop nums1 and add to set.
     // 2) Loop nums2, and add any intersection into a new set.
     // 3) Convert set to array and return.
     Set<Integer> set1 = new HashSet<>();
