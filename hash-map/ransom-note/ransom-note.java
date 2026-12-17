@@ -15,8 +15,8 @@ public class Solution {
     // Loop the ransomNote, and exhaust the available characters from 
     // the magazine. Deduct the count from the note if available. If 
     // not available, return false. 
-    for(char c : ransomNote.toCharArray()){
-      if(magChars.merge(c, -1, Integer::sum) < 0){
+    for(int i = 0; i < ransomNote.length(); i++){
+      if(magChars.merge(ransomNote.charAt(i), -1, Integer::sum) < 0){
         return false;
       }
     }
