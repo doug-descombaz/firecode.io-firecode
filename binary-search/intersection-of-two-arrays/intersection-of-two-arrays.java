@@ -11,7 +11,7 @@ public class Solution {
     // 2) Loop nums2, and add any intersection into a new set.
     // 3) Convert set to array and return.
     Set<Integer> set1 = new HashSet<>();
-    Set<Integer> returnSet = new HashSet<>();
+    Set<Integer> intersection = new HashSet<>();
 
     for(int num1 : nums1){
       set1.add(num1);
@@ -19,10 +19,10 @@ public class Solution {
 
     for(int num2 : nums2){
       if(set1.contains(num2)){
-        returnSet.add(num2);
+        intersection.add(num2);
       }
     }
 
-    return returnSet.stream().mapToInt(Integer::intValue).toArray();
+    return intersection.stream().mapToInt(Integer::intValue).toArray();
   }
 }
