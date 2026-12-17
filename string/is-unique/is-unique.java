@@ -6,6 +6,10 @@ import java.util.Set;
 
 public class Solution {
   public boolean areAllAsciiCharactersUnique(String str) {
+    if(str.length() > 128){
+      return false;
+    }
+
     Set<Character> chars = new HashSet<>();
 
     for(char c : str.toCharArray()){
