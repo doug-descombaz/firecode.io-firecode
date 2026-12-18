@@ -3,7 +3,6 @@
 
 import java.util.Set;
 import java.util.HashSet;
-import java.util.NoSuchElementException;
 
 public class Solution {
   public int uniqueNumber(int[] arr) {
@@ -23,12 +22,6 @@ public class Solution {
       }      
     }
 
-    try{
-      return candidates.iterator().next();
-    }
-    catch(NoSuchElementException  e){
-      return Integer.MIN_VALUE;
-    }
-    
+    return candidates.iterator().next();    
   }
 }
