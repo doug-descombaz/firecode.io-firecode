@@ -3,10 +3,6 @@
 
 public class Solution {
   public Boolean isPalindrome(int input) {
-    if(input == 0){
-      return true;
-    }
-
     int reverse = 0;
     int orig = input;
     while(input > 0){
