@@ -16,6 +16,7 @@
 | [Decimal to Binary](https://firecode.io/firelogs/problems/22-decimal-to-binary?ref=gh) | Recursion | Easy | Java | [decimal-to-binary.java](recursion/decimal-to-binary/decimal-to-binary.java) |
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
 | [Recursive Power](https://firecode.io/firelogs/problems/29-simple-recursive-raise-to-power?ref=gh) | Recursion | Easy | Java | [recursive-power.java](recursion/recursive-power/recursive-power.java) |
+| [Averages of Subarrays of Size K](https://firecode.io/firelogs/problems/110-average-of-contiguous-subarrays?ref=gh) | Sliding window | Easy | Java | [averages-of-subarrays-of-size-k.java](sliding-window/averages-of-subarrays-of-size-k/averages-of-subarrays-of-size-k.java) |
 | [Contains Duplicate](https://firecode.io/problems/java/contains-duplicate?ref=gh) | Sorting | Easy | Java | [contains-duplicate.java](sorting/contains-duplicate/contains-duplicate.java) |
 | [Valid Anagram](https://firecode.io/firelogs/problems/389-anagram-checker?ref=gh) | Sorting | Easy | Java | [valid-anagram.java](sorting/valid-anagram/valid-anagram.java) |
 | [First Unique Character in a String](https://firecode.io/firelogs/problems/17-find-the-first-non-duplicate-character-in-the-string?ref=gh) | String | Easy | Java | [first-unique-character-in-a-string.java](string/first-unique-character-in-a-string/first-unique-character-in-a-string.java) |
