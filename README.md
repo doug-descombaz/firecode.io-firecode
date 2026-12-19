@@ -17,6 +17,7 @@
 | [Fibonacci Number](https://firecode.io/firelogs/problems/5-nth-fibonacci-number-with-recursion?ref=gh) | Recursion | Easy | Java | [fibonacci-number.java](recursion/fibonacci-number/fibonacci-number.java) |
 | [Recursive Power](https://firecode.io/firelogs/problems/29-simple-recursive-raise-to-power?ref=gh) | Recursion | Easy | Java | [recursive-power.java](recursion/recursive-power/recursive-power.java) |
 | [Contains Duplicate](https://firecode.io/problems/java/contains-duplicate?ref=gh) | Sorting | Easy | Java | [contains-duplicate.java](sorting/contains-duplicate/contains-duplicate.java) |
+| [Valid Anagram](https://firecode.io/firelogs/problems/389-anagram-checker?ref=gh) | Sorting | Easy | Java | [valid-anagram.java](sorting/valid-anagram/valid-anagram.java) |
 | [First Unique Character in a String](https://firecode.io/firelogs/problems/17-find-the-first-non-duplicate-character-in-the-string?ref=gh) | String | Easy | Java | [first-unique-character-in-a-string.java](string/first-unique-character-in-a-string/first-unique-character-in-a-string.java) |
 | [Is Unique](https://firecode.io/firelogs/problems/1-unique-characters-in-an-ascii-string?ref=gh) | String | Easy | Java | [is-unique.java](string/is-unique/is-unique.java) |
 | [Palindrome String](https://firecode.io/firelogs/problems/2-palindrome-tester?ref=gh) | Two pointers | Easy | Java | [palindrome-string.java](two-pointers/palindrome-string/palindrome-string.java) |
