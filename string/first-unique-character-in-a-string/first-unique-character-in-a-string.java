@@ -7,11 +7,9 @@ import java.util.Map;
 public class Solution {
   public char firstUniqueChar(String str) {
     Map<Character, Integer> counts = new LinkedHashMap<>();
-
-    for(char c : str.toCharArray()){
-      counts.merge(c, 1, Integer::sum);
+    for(int i = 0; i < str.length(); i++){
+      counts.merge(str.charAt(i), 1, Integer::sum);      
     }
-
     for(Map.Entry<Character, Integer> entry : counts.entrySet()){
       if(entry.getValue() == 1){
         return entry.getKey();
