@@ -4,17 +4,17 @@
 public class Solution {
 
   public int findMaxConsecutiveOnes(int[] nums) {
-    int curr = 0;
     int max = 0;
+    int curr = 0;
 
-    for(int i : nums){
-      if(i == 1){
+    for(int num : nums){
+      if(num == 1){
         curr++;
-        max = curr > max ? curr : max;      
       }
       else{
         curr = 0;
       }
+      max = max > curr ? max : curr;
     }
 
     return max;
