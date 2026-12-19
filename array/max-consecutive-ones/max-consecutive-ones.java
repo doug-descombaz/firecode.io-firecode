@@ -5,16 +5,16 @@ public class Solution {
 
   public int findMaxConsecutiveOnes(int[] nums) {
     int max = 0;
-    int curr = 0;
+    int streak = 0;
 
     for(int num : nums){
       if(num == 1){
-        curr++;
+        streak++;
       }
       else{
-        curr = 0;
+        streak = 0;
       }
-      max = max > curr ? max : curr;
+      max = max > streak ? max : streak;
     }
 
     return max;
