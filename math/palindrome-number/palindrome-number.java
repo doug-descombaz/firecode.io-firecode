@@ -3,14 +3,16 @@
 
 public class Solution {
   public Boolean isPalindrome(int input) {
-    int reverse = 0;
-    int orig = input;
-    while(input > 0){
-      reverse = reverse * 10 + input % 10;
-      input /= 10;
+    int forward = input;
+    int reverse = 0;    
+    while(forward > 0){
+      reverse = (reverse * 10) + (forward % 10);
+      forward /=10;
     }
 
-    return reverse == orig;
+    System.out.println(input);
+    System.out.println(reverse);
+
+    return reverse == input;
   }
-    
 }
