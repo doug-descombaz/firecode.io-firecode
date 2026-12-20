@@ -3,12 +3,19 @@
 
 public class Solution {
   public int reverse(int input) {
-    int output = 0;
-    while(input > 0) {
-      output = (output * 10) + (input % 10);
-      input = input / 10;
+    // ) Create a response variable. 
+    // ) For each digit in input. 
+    //  ) Shift the response variable digits to the left.
+    //  ) Append the lowest order diget from input to response.
+    //  ) Pop the lowest order digit from input
+    // ) return
+    int response = 0;
+    while(input > 0){
+      response *= 10;
+      response += input % 10;
+      input /= 10;
     }
 
-    return output;
+    return response;
   }
 }
