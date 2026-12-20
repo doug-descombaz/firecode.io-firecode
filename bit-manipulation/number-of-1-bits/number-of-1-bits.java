@@ -4,13 +4,11 @@
 public class Solution {
 
   public int hammingWeight(int n) {
-    int weight = 0;
-
+    int count = 0;
     while(n > 0){
-      weight += n % 2;
+      count += n & 1;
       n /= 2;
     }
-
-    return weight;
+    return count;
   }
 }
