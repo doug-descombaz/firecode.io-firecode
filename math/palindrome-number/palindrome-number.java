@@ -10,9 +10,6 @@ public class Solution {
       forward /=10;
     }
 
-    System.out.println(input);
-    System.out.println(reverse);
-
     return reverse == input;
   }
 }
