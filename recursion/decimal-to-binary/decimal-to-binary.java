@@ -6,13 +6,12 @@ public class Solution {
     if(decimal == 0){
       return "0";
     }
-    StringBuilder str = new StringBuilder();
-
+    
+    StringBuilder buff = new StringBuilder();    
     while(decimal > 0){
-      str.insert(0, decimal % 2);
+      buff.insert(0, decimal & 1);
       decimal /= 2;
     }
-
-    return str.toString();
+    return buff.toString();
   }
 }
