@@ -1,27 +1,21 @@
 // Unique Number (Array, Easy)
 // https://firecode.io/problems/java/unique-number?ref=gh
 
-import java.util.Set;
 import java.util.HashSet;
+import java.util.Set;
 
 public class Solution {
   public int uniqueNumber(int[] arr) {
-    Set<Integer> candidates = new HashSet<>();
-    Set<Integer> ruledOut = new HashSet<>();
-
+    Set<Integer> singles = new HashSet<>();
+    Set<Integer> dupes = new HashSet<>();
+    
     for(int i : arr){
-      if(ruledOut.contains(i)){
-        continue;
+      singles.add(i);
+      if(!dupes.add(i)){
+        singles.remove(i);
       }
-      if(candidates.contains(i)){
-        ruledOut.add(i);
-        candidates.remove(i);
-      }
-      else{
-        candidates.add(i);
-      }      
     }
-
-    return candidates.iterator().next();    
+    
+    return singles.iterator().next();
   }
 }
