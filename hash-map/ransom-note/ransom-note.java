@@ -4,23 +4,25 @@
 import java.util.*;
 
 public class Solution {
+  private final static int ALPH_SIZE = 26;
 
   public boolean canConstruct(String ransomNote, String magazine) {
-    // Make map w/ counts of each character available in magazine.
-    Map<Character, Integer> magChars = new HashMap<>();
-    for(char c : magazine.toCharArray()){
-      magChars.merge(c, 1, Integer::sum);
-    }
-
-    // Loop the ransomNote, and exhaust the available characters from 
-    // the magazine. Deduct the count from the note if available. If 
-    // not available, return false. 
-    for(int i = 0; i < ransomNote.length(); i++){
-      if(magChars.merge(ransomNote.charAt(i), -1, Integer::sum) < 0){
+    int[] rHistogram = makeHistogram(ransomNote);
+    int[] mHistogram = makeHistogram(magazine);
+    
+    for(int i = 0; i < ALPH_SIZE; i++){
+      if(rHistogram[i] > mHistogram[i]){
         return false;
       }
     }
-
     return true;
+  }
+
+  private int[] makeHistogram(final String str){
+    int[] histogram = new int[ALPH_SIZE];
+    for(int i = 0; i < str.length(); i++){
+      histogram[str.charAt(i) - 'a']++;
+    }
+    return histogram;
   }
 }
