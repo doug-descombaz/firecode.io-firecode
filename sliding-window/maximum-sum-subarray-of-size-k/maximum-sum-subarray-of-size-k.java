@@ -9,14 +9,11 @@ public class Solution {
     int i = 0;
     do {
       buffer += arr[i++];
-      System.out.printf("Buffer @%d = %d\n", (i -1), buffer);
       if(i < k){
-        System.out.printf("Booting...\n");
         continue;
       }
 
       max = max > buffer ? max : buffer;
-      System.out.println("max = " + max);
       buffer -= arr[i - k];
     } while(i < arr.length);
 
