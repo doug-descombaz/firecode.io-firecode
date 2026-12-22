@@ -1,28 +1,19 @@
 // Intersection of Two Arrays (Binary search, Easy)
 // https://firecode.io/problems/java/intersection-of-two-arrays?ref=gh
 
+import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
+import java.util.stream.Collectors;
 
 public class Solution {
 
   public int[] intersection(int[] nums1, int[] nums2) {
-    // 1) Loop nums1 and add to set.
-    // 2) Loop nums2, and add any intersection into a new set.
-    // 3) Convert set to array and return.
-    Set<Integer> set1 = new HashSet<>();
-    Set<Integer> intersection = new HashSet<>();
+    Set<Integer> set1 = Arrays.stream(nums1).boxed().collect(Collectors.toSet());
+    Set<Integer> set2 = Arrays.stream(nums2).boxed().collect(Collectors.toSet());
 
-    for(int num1 : nums1){
-      set1.add(num1);
-    }
-
-    for(int num2 : nums2){
-      if(set1.contains(num2)){
-        intersection.add(num2);
-      }
-    }
-
-    return intersection.stream().mapToInt(Integer::intValue).toArray();
+    set1.retainAll(set2);
+    return set1.stream().mapToInt(Integer::intValue).toArray();
   }
+
 }
