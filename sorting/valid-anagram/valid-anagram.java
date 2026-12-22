@@ -13,9 +13,6 @@ public class Solution {
 
     for(int i = 0; i < s.length(); i++){
       counts[s.charAt(i) - 'a']++;
-    }
-
-    for(int i = 0; i < t.length(); i++){
       counts[t.charAt(i) - 'a']--;
     }
 
